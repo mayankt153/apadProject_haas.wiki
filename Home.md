@@ -34,12 +34,12 @@ Project Plan:
 6. Deploying and hosting the project (_we will do it together_)
 
 # Features
-***
 
 ### Frontend
 
 
 ### Backend
+
 
 ### Database
  
