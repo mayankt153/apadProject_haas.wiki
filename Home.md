@@ -32,4 +32,14 @@ Project Plan:
 5. Creating database (Users, projects and resources)
 6. Creating API's to exchange data between client and server
 6. Deploying and hosting the project (_we will do it together_)
+
+# Features
+***
+
+### Frontend
+
+
+### Backend
+
+### Database
  
