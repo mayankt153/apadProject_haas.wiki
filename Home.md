@@ -36,7 +36,16 @@ Project Plan:
 # Features
 
 ### Frontend
-
+1. Allow user to login or create account
+2. Allow user to create new project or be added to existing project using projectID
+3. Allow user to check out assets
+4. Allow user to check in assets
+5. Prompt user with error message if they check out too many assets
+6. Prompt user with a success message if they checked out appropriate assets
+7. Prompt user with success message when they check in assets
+8. Allow user to specify the amount of assets they want to check in/out
+9. Allow user to navigate between pages with navigation bar
+10. Allow the user to log out of account
 
 ### Backend
 
