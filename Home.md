@@ -42,4 +42,8 @@ Project Plan:
 
 
 ### Database
+
+# UI Sketch
+[Project Sketch.pdf](https://github.com/mayankt153/apadProject_haas/files/12065395/Project.Sketch.pdf)
+
  
