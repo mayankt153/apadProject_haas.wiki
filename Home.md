@@ -47,6 +47,23 @@ Project Plan:
 9. Allow user to navigate between pages with navigation bar
 10. Allow the user to log out of account
 
+Jose:
+1. Allow users to sign in using their userid and password, granting them access to their accounts and project management capabilities.
+2. Allow users to click on "New User" and enter a new userid and password, facilitating the creation of new accounts for managing projects.
+3. Allow users to create new projects by providing project name, description, and projectID, enabling effective organization and tracking of 
+   projects.
+4. Allow users to view a list of existing projects and choose to log in to a specific project, allowing them to resume work on previously 
+   created projects.
+5. Allow the system to store user information and project details securely in a database, ensuring data integrity and accessibility.
+6. Allow the implementation of an API to provide authorized access to user and project information stored in the database, enabling 
+   interaction with the data from external systems or applications.
+7. Allow the encryption of userids and passwords to enhance security and protect sensitive user information.
+8. Allow users to reset their passwords in case they forget them, providing a mechanism to regain access to their accounts.
+9. Allow system administrators to manage user accounts, including creating, updating, and deleting user profiles, ensuring system integrity 
+   and user management.
+10. Allow users to log out from their accounts, ensuring the secure closure of their sessions and preventing unauthorized access to their 
+   projects.
+
 ### Backend
 
 
