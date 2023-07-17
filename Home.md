@@ -73,6 +73,13 @@ Jose:
 6. As a developer, I would like to deploy the program on Heroku so that it can be accessed over the Internet.
 
 ### Database
+1. The solution should utilize MongoDB as the document database engine, hosted in the cloud environment.
+2. The data should be organized into logical collections and individual documents within each collection.
+3. It is important to have a clear and up-to-date diagram illustrating the structure of each collection and its properties. This will help understand the data model and facilitate future development and maintenance.
+4. Each collection and its properties should have accompanying metadata describing each document's purpose and content. This metadata should be easily accessible and maintained to ensure accurate documentation.
+5. Security measures must be implemented to encrypt sensitive data, particularly credentials, stored in the database. This will help protect the data from unauthorized access or exposure.
+6. To ensure efficient query performance, proper indexing strategies should be considered based on the analysis of the anticipated queries. Indexes should be created for frequently executed queries and optimized to improve response times.
+7. Scalability should be a key consideration, allowing the solution to handle increasing amounts of data and user load over time. 
 
 # UI Sketch
 [Project Sketch.pdf](https://github.com/mayankt153/apadProject_haas/files/12065395/Project.Sketch.pdf)
