@@ -65,7 +65,12 @@ Jose:
    projects.
 
 ### Backend
-
+1. As a developer, I would like to use Python to build the website backend.
+2. As a developer, I would like to learn how to make a web application using Flask.
+3. As a developer, I would like to use JSON to exchange data between users' browsers and servers.
+4. As a developer, I would like to research how to connect the website's back end and Mongodb database.
+5. As a developer, I would like to host the code on Git Hub.
+6. As a developer, I would like to deploy the program on Heroku so that it can be accessed over the Internet.
 
 ### Database
 
