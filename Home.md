@@ -65,12 +65,17 @@ Jose:
    projects.
 
 ### Backend
-1. As a developer, I would like to use Python to build the website backend.
-2. As a developer, I would like to learn how to make a web application using Flask.
-3. As a developer, I would like to use JSON to exchange data between users' browsers and servers.
-4. As a developer, I would like to research how to connect the website's back end and Mongodb database.
-5. As a developer, I would like to host the code on Git Hub.
-6. As a developer, I would like to deploy the program on Heroku so that it can be accessed over the Internet.
+1. User Authentication: Implement user registration, login, and logout functionality to secure the application and identify users.
+2. Database Integration: Connect the backend to a database (MongoDB) to store user data, project details, and resource information.
+3. API Endpoints: Create APIs for essential CRUD (Create, Read, Update, Delete) operations for managing users, projects, and resources.
+4. Input Validation: Implement basic validation to ensure that data entered by users is correct and prevent common security vulnerabilities.
+5. Error Handling: Handle errors and exceptions to provide meaningful error messages and prevent application crashes.
+6. Session Management: Maintain user sessions to keep users authenticated and provide a personalized experience.
+7. Security Measures: Implement basic security measures like encryption to protect user data.
+8. Logging: Set up logging functionality to track important events and troubleshoot issues.
+9. Deployment: Deploy the backend application to a hosting platform (e.g., Heroku) to make it accessible over the internet.
+10. Documentation: Provide basic documentation for the backend APIs, including descriptions of endpoints, expected parameters, and responses.
+
 
 ### Database
 1. The solution should utilize MongoDB as the document database engine, hosted in the cloud environment.
