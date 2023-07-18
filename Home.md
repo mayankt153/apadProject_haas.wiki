@@ -89,6 +89,9 @@ Jose:
 
 _**Based on the above work items following epics has been defined. The epics are subject to change as the team progresses with the project.**_
 
+The epics has user stories, both can be found on jira in the given link. 
+https://apadproject.atlassian.net/jira/software/projects/HSP/issues/
+
 **Epic 1**: Designing the project and development of the Home page 
 
 Design the wireframe and UI of the entire haas application. Develop the home page of the application to describe the project and navigate between admin page (for admin control and resource management) user login.
