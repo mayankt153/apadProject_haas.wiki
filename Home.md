@@ -12,7 +12,7 @@ Team Members:
 Tools used: 
 
 React js
-Node js
+Flask (Python)
 Heroku
 Github
 Jira
